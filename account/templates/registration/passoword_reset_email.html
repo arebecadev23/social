@@ -1,0 +1,7 @@
+Alguém solicitou a redefinição de senha para o endereço de e-mail {{ email }}.
+
+Acesse o link abaixo para redefinir sua senha:
+
+{{ protocol }}://{{ domain }}{% url "password_reset_confirm" uidb64=uid token=token %}
+
+Seu nome de usuário, caso tenha esquecido: {{ user.get_username }}

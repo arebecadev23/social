@@ -1,0 +1,158 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5effa;
+    color: #352344;
+    min-height: 100vh;
+}
+
+/* ===== CABEÇALHO ===== */
+
+/* ===== CABEÇALHO ===== */
+
+#header {
+    min-height: 60px;
+    background: #542477;
+    color: white;
+    padding: 18px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#header a {
+    color: white;
+}
+
+#header .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+
+#content {
+    min-height: calc(100vh - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+/* ===== CARTÃO DE AUTENTICAÇÃO ===== */
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(84, 36, 119, 0.12);
+}
+
+/* ===== TÍTULOS E TEXTOS ===== */
+
+.auth-card h1 {
+    color: #542477;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.auth-description {
+    color: #786a83;
+    text-align: center;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+/* ===== FORMULÁRIOS ===== */
+
+.auth-card form {
+    width: 100%;
+}
+
+.auth-card form p {
+    margin-bottom: 18px;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #49345b;
+}
+
+.auth-card input[type="text"],
+.auth-card input[type="password"],
+.auth-card input[type="email"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9c5e8;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.auth-card input:focus {
+    border-color: #8246af;
+    box-shadow: 0 0 0 3px rgba(130, 70, 175, 0.12);
+}
+
+/* ===== BOTÃO ===== */
+
+.auth-card button {
+    width: 100%;
+    padding: 14px;
+    background: #71369a;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #542477;
+}
+
+/* ===== LINKS ===== */
+
+.auth-link {
+    text-align: center;
+    margin-top: 22px;
+    margin-bottom: 0;
+}
+
+.auth-card a {
+    color: #71369a;
+    text-decoration: none;
+}
+
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+/* ===== ERROS ===== */
+
+.error-message {
+    color: #a52b48;
+    background: #fff0f2;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
